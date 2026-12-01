@@ -32,7 +32,7 @@
 # エフェクトが付いてるならダメージ増加
     data modify storage api: Argument.ID set value 4218
     function api:entity/mob/effect/get/from_id
-    execute if data storage api: Return.Effect run data modify storage api: Argument.Damage set value 1300
+    execute if data storage api: Return.Effect run data modify storage api: Argument.Damage set value 1050
 
 # 属性を指定してダメージ
     data modify storage api: Argument.AttackType set value "Physical"

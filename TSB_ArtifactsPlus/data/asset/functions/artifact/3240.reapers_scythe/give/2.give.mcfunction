@@ -35,7 +35,7 @@
     data modify storage asset:artifact Condition set value '{"text":"MPが最大まで溜まっている"}'
 
 # 攻撃に関する情報 -Damage量 (literal[]/literal) Wikiを参照 (オプション)
-    data modify storage asset:artifact AttackInfo.Damage set value "10 / 1300"
+    data modify storage asset:artifact AttackInfo.Damage set value "10 / 1050"
 # 攻撃に関する情報 -攻撃タイプ (string[]) Wikiを参照 (オプション)
     data modify storage asset:artifact AttackInfo.AttackType set value [Physical]
 # 攻撃に関する情報 -攻撃属性 (string[]) Wikiを参照 (オプション)
@@ -49,12 +49,12 @@
 # MP消費量 (int)
     data modify storage asset:artifact MPCost set value 0
 # MP必要量 (int) (オプション)
-    # data modify storage asset:artifact MPRequire set value
+    # data modify storage asset:artifact MPRequire set value 0
 # 神器のクールダウン (int) (オプション)
     # data modify storage asset:artifact LocalCooldown set value 15
 # 種別クールダウン ({Type: string, Duration: int}) (オプション)
     data modify storage asset:artifact TypeCooldown.Type set value "shortRange"
-    data modify storage asset:artifact TypeCooldown.Duration set value 10
+    data modify storage asset:artifact TypeCooldown.Duration set value 15
 # グローバルクールダウン (int) (オプション)
     # data modify storage asset:artifact SpecialCooldown set value 3600
 # クールダウンによる使用不可のメッセージを非表示にするか否か (boolean) (オプション)
