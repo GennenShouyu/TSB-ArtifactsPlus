@@ -15,7 +15,7 @@
 # 神器の名前 (TextComponentString)
     data modify storage asset:artifact Name set value '{"text":"座席付旋回式多銃身機関銃銃座","color":"dark_gray","bold":true}'
 # 神器の説明文 (TextComponentString[])
-    data modify storage asset:artifact Lore set value ['{"text":"とある神器を基に、設置型タレットとして作られた。"}','{"text":"設置時に多くのMPを消費するが、使用時にMPを消費しない。"}','{"text":"設置したタレットには右クリックで乗り込む事ができ、"}','{"text":"トリガーを持ち右クリックで弾丸を射出できる。"}','{"text":"但し、一度乗ったらタレットが消えるまで降りることが出来ない。"}']
+    data modify storage asset:artifact Lore set value ['{"text":"とある神器を基に、設置型タレットとして作られた。"}','{"text":"設置時に多くのMPを消費するが、使用時にMPを消費しない。"}','{"text":"設置したタレットには右クリックで乗り込む事ができ、"}','{"text":"トリガーを持ち右クリックで弾丸を射出できる。"}','{"text":"トリガーをオフハンドに持てば、タレットを撤収して降りることができる。"}','{"text":"また、タレットに乗った状態で死亡した場合はタレットは撤収される。"}']
 # 消費アイテム ({Item: TextComponent, Count: int, Extra?: TextComponent}) (オプション)
     # data modify storage asset:artifact ConsumeItem.Item set value
     # data modify storage asset:artifact ConsumeItem.Count set value
@@ -52,7 +52,7 @@
     data modify storage asset:artifact TypeCooldown.Type set value "summon"
     data modify storage asset:artifact TypeCooldown.Duration set value 500
 # グローバルクールダウン (int) (オプション)
-    # data modify storage asset:artifact SpecialCooldown set value
+    data modify storage asset:artifact SpecialCooldown set value 1200
 # クールダウンによる使用不可のメッセージを非表示にするか否か (boolean) (オプション)
     data modify storage asset:artifact DisableCooldownMessage set value false
 # MP不足による使用不可のメッセージを非表示にするか否か (boolean) (オプション)

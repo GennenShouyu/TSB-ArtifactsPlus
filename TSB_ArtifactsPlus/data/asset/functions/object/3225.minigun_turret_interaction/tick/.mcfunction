@@ -12,5 +12,6 @@
 
 # 消滅処理
     kill @s[scores={General.Object.Tick=400..}]
+
 # インタラクトされた場合も消滅
     execute if entity @a[tag=3275.Ride,distance=..2] run kill @s

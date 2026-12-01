@@ -18,7 +18,7 @@
     data modify storage asset:artifact Name set value '[{"text":"トリガー","color":"#ff8219"}]'
 
 # 神器の説明文 (TextComponentString[])
-    data modify storage asset:artifact Lore set value ['{"text":"このトリガーを使用することで弾を射出する。","color":"white"}','{"text":"設置したものに乗った状態でのみ使用できる。","color":"white"}']
+    data modify storage asset:artifact Lore set value ['{"text":"このトリガーを使用することで弾を射出する。","color":"white"}','{"text":"設置したタレットに乗った状態でのみ使用できる。","color":"white"}','{"text":"また、この神器をオフハンドに持つことで","color":"white"}','{"text":"タレットを撤収して降りることが出来る","color":"white"}']
 
 # 消費アイテム ({Item: TextComponent, Count: int, Extra?: TextComponent}) (オプション)
     # data modify storage asset:artifact ConsumeItem.Item set value

@@ -12,6 +12,9 @@
 # 演出
     playsound minecraft:entity.witch.throw player @a ~ ~ ~ 1.5 1
 
+# タレットから降りるためのスコアボードをリセット
+    scoreboard players set @a 1BE.TurretDismount 0
+
 # 召喚
     data modify storage api: Argument.ID set value 3223
     execute store result storage api: Argument.FieldOverride.UserID int 1 run scoreboard players get @s UserID
