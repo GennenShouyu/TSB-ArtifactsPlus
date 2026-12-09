@@ -15,7 +15,7 @@
 # 神器の名前 (TextComponentString)
     data modify storage asset:artifact Name set value '[{"text":"在りし日の幻","color":"#ff6b31"}]'
 # 神器の説明文 (TextComponentString[])
-    data modify storage asset:artifact Lore set value ['{"text":"外装が一部溶けてしまっているオイルライター。","color":"white"}','{"text":"自身を燃やし尽くし、最大MP+25%、MP自動回復+4、","color":"white"}','{"text":"火攻撃+20%を得る。","color":"white"}','{"text":"但し、発動中は最大HPの10%を喪失する。","color":"white"}','{"text":" ","color":"gray"}','{"text":"今を消し炭にしてでも、過去に縋りたいあなたに。","color":"gray"}']
+    data modify storage asset:artifact Lore set value ['{"text":"外装が一部溶けてしまっているオイルライター。","color":"white"}','{"text":"自身を燃やし尽くし、最大MP+35%、MP自動回復+4、","color":"white"}','{"text":"火攻撃+20%を得る。","color":"white"}','{"text":"但し、発動中は最大HPの10%を喪失する。","color":"white"}','{"text":" ","color":"gray"}','{"text":"今を消し炭にしてでも、過去に縋りたいあなたに。","color":"gray"}']
 
 # 消費アイテム ({Item: TextComponent, Count: int, Extra?: TextComponent}) (オプション)
     # data modify storage asset:artifact ConsumeItem.Item set value
