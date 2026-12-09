@@ -66,3 +66,6 @@
 
     # プラズマティック・ソード artifact/3273.plasmatic_sword
     scoreboard objectives add 1BB.Combo dummy
+
+    # トリガー artifact/3276.minigun_turret_trigger
+    scoreboard objectives add 1BE.TurretDismount deathCount
