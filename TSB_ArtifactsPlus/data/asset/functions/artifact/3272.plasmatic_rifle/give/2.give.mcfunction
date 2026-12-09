@@ -15,7 +15,7 @@
 # 神器の名前 (TextComponentString)
     data modify storage asset:artifact Name set value '{"text":"プラズマティック・ライフル","color":"#67ffeb","bold":true,"underlined":true}'
 # 神器の説明文 (TextComponentString[])
-    data modify storage asset:artifact Lore set value ['{"text":"敵を貫通し、跳弾する弾を放つ。"}','[{"text":"ダメージを受けた敵に"},{"text":"帯電・負","color":"aqua"},{"text":"を付与する。"}]','[{"text":"その敵に"},{"text":"帯電・正","color":"aqua"},{"text":"が付与されている場合、周囲の敵を巻き込む爆発を起こす。"}]','{"text":"また、跳弾した弾は多段ヒットし、跳弾するごとに火力が上昇する。"}','{"text":"しゃがんで使用することで形態を変更できる。"}','{"text":" "}','{"text":"跳弾するエネルギー弾を放つ銃。","color":"gray"}','{"text":"二つの形態を持っている。今は銃のようだ。","color":"gray"}']
+    data modify storage asset:artifact Lore set value ['{"text":"敵を貫通し、跳弾する弾を放つ。"}','[{"text":"ダメージを受けた敵に"},{"text":"帯電・負","color":"aqua"},{"text":"を付与する。"}]','[{"text":"その敵に"},{"text":"帯電・正","color":"aqua"},{"text":"が付与されている場合、周囲の敵を巻き込む爆発を起こす。"}]','{"text":"また、跳弾した弾は多段ヒットし、跳弾するごとに火力が上昇する。"}','{"text":"ただし、大きな敵相手にはダメージが大きく減衰する。"}','{"text":"しゃがんで使用することで形態を変更できる。"}','{"text":" "}','{"text":"跳弾するエネルギー弾を放つ銃。","color":"gray"}','{"text":"二つの形態を持っている。今は銃のようだ。","color":"gray"}']
 # 消費アイテム ({Item: TextComponent, Count: int, Extra?: TextComponent}) (オプション)
     # data modify storage asset:artifact ConsumeItem.Item set value
     # data modify storage asset:artifact ConsumeItem.Count set value

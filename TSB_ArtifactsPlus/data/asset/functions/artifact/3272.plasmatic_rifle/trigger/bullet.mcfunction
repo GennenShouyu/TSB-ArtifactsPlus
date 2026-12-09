@@ -29,6 +29,8 @@
     execute if entity @s[tag=3272.reflection_2] run data modify storage api: Argument.Damage set value 1000
     execute if entity @s[tag=3272.reflection_3] run data modify storage api: Argument.Damage set value 1250
     execute if entity @s[tag=3272.reflection_4] run data modify storage api: Argument.Damage set value 1500
+# 大きな敵に対して減衰
+    execute if entity @e[type=#lib:living,tag=LandingTarget,tag=ExtendedCollision,distance=..10] store result storage api: Argument.Damage double 0.01 run data get storage api: Argument.Damage 10
 
 # 着弾
     execute positioned ~-0.5 ~-0.5 ~-0.5 as @e[type=#lib:living,type=!player,tag=!Uninterferable,tag=!already_hit,dx=0,limit=1] at @s run function asset:artifact/3272.plasmatic_rifle/trigger/hit
