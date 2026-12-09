@@ -15,7 +15,7 @@
 # 神器の名前 (TextComponentString)
     data modify storage asset:artifact Name set value '{"text":"プラズマティック・ブレード","color":"#67ffeb","bold":true,"underlined":true}'
 # 神器の説明文 (TextComponentString[])
-    data modify storage asset:artifact Lore set value ['{"text":"近くの敵を纏めて攻撃する斬撃を放つ。"}','[{"text":"ダメージを受けた敵に"},{"text":"帯電・正","color":"aqua"},{"text":"を付与する。"}]','[{"text":"その敵に"},{"text":"帯電・負","color":"aqua"},{"text":"が付与されている場合、周囲の敵を巻き込む爆発を起こす。"}]','{"text":"コンボフィニッシュでは、前方に広範囲の攻撃を行う。"}','{"text":"また、しゃがんで使用することで形態を変更できる。"}','{"text":" "}','{"text":"電気エネルギーを纏い、触れた敵を感電させる剣。","color":"gray"}','{"text":"二つの形態を持っている。今は剣のようだ。","color":"gray"}']
+    data modify storage asset:artifact Lore set value ['{"text":"近くの敵をまとめて攻撃する斬撃を放つ。"}','[{"text":"ダメージを受けた敵に"},{"text":"帯電・正","color":"aqua"},{"text":"を付与する。"}]','[{"text":"その敵に"},{"text":"帯電・負","color":"aqua"},{"text":"が付与されている場合、周囲の敵を巻き込む爆発を起こす。"}]','{"text":"コンボフィニッシュでは、前方に広範囲の攻撃を行う。"}','{"text":"また、しゃがんで使用することで形態を変更できる。"}','{"text":" "}','{"text":"電気エネルギーを纏い、触れた敵を感電させる剣。","color":"gray"}','{"text":"二つの形態を持っている。今は剣のようだ。","color":"gray"}']
 # 消費アイテム ({Item: TextComponent, Count: int, Extra?: TextComponent}) (オプション)
     # data modify storage asset:artifact ConsumeItem.Item set value
     # data modify storage asset:artifact ConsumeItem.Count set value
