@@ -6,7 +6,7 @@
 
 # 攻撃補正を付与(火+X%)
     data modify storage api: Argument.UUID set value [I;1,3,4210,0]
-    data modify storage api: Argument.Amount set value 0.2f
+    data modify storage api: Argument.Amount set value 0.35f
     data modify storage api: Argument.Operation set value "multiply"
     function api:modifier/attack/fire/add
 
