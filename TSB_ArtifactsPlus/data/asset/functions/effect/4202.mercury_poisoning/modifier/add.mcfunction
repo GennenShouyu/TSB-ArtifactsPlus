@@ -23,4 +23,4 @@
     function api:modifier/defense/base/add
 
 # 移動速度+15%
-    attribute @s generic.movement_speed modifier add 00000001-0000-0003-0000-00cb00000000 "4202.Speed" 0.15 multiply
+    attribute @s generic.movement_speed modifier add 00000001-0000-0003-0000-00cb00000000 "4202.Speed" 0.05 multiply
