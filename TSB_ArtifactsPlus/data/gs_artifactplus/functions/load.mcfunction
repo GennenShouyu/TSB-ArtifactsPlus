@@ -2,6 +2,10 @@
 
 
     scoreboard objectives add TSBAP.message dummy
+    scoreboard objectives add TSBAP.trigger trigger
+    scoreboard objectives add TSBAP.limited_1 dummy
+    scoreboard objectives add TSBAP.limited_2 dummy
+    
     # メッセージ（一度のみ表示）
     execute unless score #global TSBAP.message matches 1 run schedule function gs_artifactplus:message 1s replace
 
@@ -69,3 +73,8 @@
 
     # トリガー artifact/3276.minigun_turret_trigger
     scoreboard objectives add 1BE.TurretDismount deathCount
+
+    # 謀剣「カルネージ」 artifact/3278.carnage_of_intrigue
+    scoreboard objectives add 1BF.Combo dummy
+    scoreboard objectives add 1BF.Count dummy
+    scoreboard players set #global 1BF.Count 8
