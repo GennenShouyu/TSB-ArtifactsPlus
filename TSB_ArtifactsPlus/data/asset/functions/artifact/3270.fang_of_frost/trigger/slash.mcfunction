@@ -16,7 +16,7 @@
     execute as @e[type=#lib:living,type=!player,tag=1B6.Hit,tag=!Uninterferable,distance=..3] positioned ^ ^ ^-100 run tag @s[type=#lib:living,type=!player,tag=1B6.Hit,tag=!Uninterferable,distance=..100] remove 1B6.Hit
 
 # ダメージ
-    data modify storage api: Argument.Damage set value 110
+    data modify storage api: Argument.Damage set value 90
     data modify storage api: Argument.AttackType set value "Physical"
     data modify storage api: Argument.ElementType set value "Water"
     data modify storage api: Argument.AdditionalMPHeal set value 6
